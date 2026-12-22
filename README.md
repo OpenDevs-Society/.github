@@ -53,17 +53,9 @@ Kod bilmeniz şart değil.
 
 <br />
 
-## 👥 Ekip
+## 👤 Kurucu
 
-<table>
-  <tr>
-    <td align="center" width="180">
-      <a href="https://github.com/Enard52"><img src="https://avatars.githubusercontent.com/u/223665159?v=4" width="88" alt="Enard52" /><br /><b>Ensar</b></a><br />
-      <sub>Kurucu · @Enard52</sub>
-    </td>
-    <td align="center" width="180">
-      <a href="https://github.com/hadesonline02"><img src="https://avatars.githubusercontent.com/u/59422835?v=4" width="88" alt="hadesonline02" /><br /><b>Eray</b></a><br />
-      <sub>Kurucu · @hadesonline02</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Enard52"><img src="https://avatars.githubusercontent.com/u/223665159?v=4" width="88" alt="Enard52" /><br /><b>Ensar</b></a><br />
+  <sub>@Enard52</sub>
+</p>
