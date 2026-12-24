@@ -29,7 +29,7 @@
 
 | 🔒 Yerel öncelikli | 💻 Her yerde | 🌍 Herkes için |
 |:--|:--|:--|
-| Cihaz komutları ağınızdan çıkmaz. | Windows, Linux, macOS, Android. | 68 dil. |
+| Cihaz komutları ağınızdan çıkmaz. | Windows, Linux, macOS, Android, iOS (kendin yükle). | 68 dil. |
 
 <p align="center">
   <a href="https://nexus-smarthome.pages.dev/tr/"><b>🌐 Siteye git</b></a>
